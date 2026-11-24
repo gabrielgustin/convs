@@ -64,7 +64,7 @@ export function Footer() {
             © {new Date().getFullYear()} CONVS Abogados Asociados. Todos los derechos reservados.
           </p>
           <div className="mt-6 inline-flex items-center gap-3 text-secondary-foreground/60">
-            <span className="text-sm">Created by</span>
+            <span className="text-sm">Desarrollado por</span>
             <a
               href="https://www.autogestiva.com.ar"
               target="_blank"
@@ -72,13 +72,7 @@ export function Footer() {
               className="group inline-flex items-center"
               aria-label="Visitar Autogestiva"
             >
-              <img
-                loading="lazy"
-                decoding="async"
-                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logofooter-DJsq2VsZ29M69TvduXUxBFF0OQf8AX.png"
-                alt="Autogestiva"
-                className="h-12 w-auto opacity-80 brightness-0 invert transition-opacity group-hover:opacity-100"
-              />
+              <svg viewBox="0 0 40 42" className="h-[1.3em] w-auto" role="img" aria-label="Autogestiva"><path d="M0 40 L15.5 0 H24.5 L40 40 H30.5 L20 13 L9.5 40 Z" fill="currentColor" /><path transform="translate(-4.4 -6) scale(1.2)" d="M19 22 V37.5 l3.9-3.7 2.9 6 2.8-1.4-2.9-5.9 h5.3z" fill="#f97316" /></svg>
             </a>
           </div>
         </div>
